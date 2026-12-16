@@ -1,0 +1,58 @@
+.ad { container-type:inline-size; overflow-wrap:anywhere; padding-bottom:20px; }
+.ad a svg { vertical-align:middle; }
+.ad-back { text-decoration:none; }
+.ad-heading,.ad-row,.ad-toolbar,.ad-tabs { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+.ad-heading { justify-content:space-between; margin:14px 0; }
+.ad-heading h2 { font-size:clamp(25px,3vw,42px); margin:4px 0; line-height:1.12; }
+.ad-heading label { display:grid; gap:4px; color:var(--muted); font-size:13px; max-width:100%; }
+.ad select,.ad input { width:100%; min-width:0; max-width:100%; color:inherit; background:var(--deep); border:1px solid #425465; padding:8px; }
+.ad-hero,.ad-workspace { display:grid; grid-template-columns:minmax(0,2fr) minmax(0,1fr); gap:14px; align-items:start; }
+.ad-workspace { grid-template-columns:minmax(0,1fr) minmax(0,2fr); }
+.ad-media,.ad-box { padding:16px; }
+.ad-media { background:var(--deep); }
+.ad-video { min-height:clamp(190px,24cqw,320px); align-content:center; }
+.ad-media iframe { display:block; border:0; width:100%; min-height:200px; aspect-ratio:16/9; margin-block:12px; }
+.ad-box h3,.ad-media h3 { margin:0 0 9px; }
+.ad-media>svg { color:var(--muted); margin-bottom:8px; }
+.ad p,.ad dl { line-height:1.55; margin:8px 0; }
+.ad-facts { display:grid; grid-template-columns:minmax(0,auto) minmax(0,1fr); gap:5px 10px; font-size:13px; }
+.ad-facts dt { color:var(--muted); }
+.ad-facts dd { margin:0; }
+.ad-toolbar { position:sticky; top:0; z-index:3; background:var(--deep); border-bottom:1px solid var(--line); padding:8px 10px; font-size:12px; }
+.ad-toolbar[data-away=false] { visibility:hidden; height:0; padding:0; border:0; }
+.ad-tabs { margin:14px 0 10px; }
+.ad-tabs a,.ad-track a { text-decoration:none; }
+.ad :is([aria-current=page],[aria-current=true],[aria-pressed=true]) { border-color:var(--accent); }
+.ad-index { position:sticky; top:75px; max-height:calc(100dvh - 195px); overflow:auto; }
+.ad-index-item { display:grid; gap:5px; background:transparent; width:100%; border:0; border-left:2px solid transparent; border-bottom:1px solid var(--line); text-align:left; padding:11px; text-decoration:none; color:inherit; }
+.ad-index-item:hover,.ad-index-item[aria-current=true],.ad-index-item[aria-pressed=true] { background:var(--deep); }
+.ad-index-item small,.ad-box h3 small { color:var(--muted); font-size:12px; }
+.ad-search { padding:10px; display:grid; gap:7px; }
+.ad-index .ad-selector { display:none; }
+.ad-block { border-top:1px solid var(--line); margin-top:14px; padding-top:12px; }
+.ad-block summary { font-weight:bold; margin-bottom:6px; }
+.ad-quote,.ad-status { padding:10px; background:var(--deep); margin-top:9px; }
+.ad-quote small { display:block; margin-bottom:6px; }
+.ad-quote blockquote { margin:4px 0 12px; white-space:pre-wrap; }
+.ad-track { margin-top:14px; }
+.ad-track-axis { height:8px; position:relative; background:var(--line); margin-bottom:7px; }
+.ad-track-axis span { display:block; position:absolute; height:100%; background:#a7bac9; min-width:2px; }
+@container (max-width:780px) { .ad-hero { grid-template-columns:minmax(0,1fr); } }
+@container (max-width:570px) {
+  .ad-workspace { grid-template-columns:minmax(0,1fr); }
+  .ad-index { position:static; max-height:none; }
+  .ad-index .ad-selector { display:inline-flex; margin:7px; }
+  #ad-index-body[data-open=false] { display:none; }
+}
+
+.ad-citation-header { margin-bottom:10px; }
+main:has(.ad) { scroll-padding-top:64px; }
+.ad-reading-top,.ad-reading-controls { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+.ad-reading-controls a,.ad-reading-record { text-decoration:none; }
+.ad-reading-controls span { min-width:48px; text-align:center; font-size:12px; color:var(--muted); font-variant-numeric:tabular-nums; }
+.ad-reading-bottom { display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; }
+.ad-reading-record { display:flex; align-items:center; gap:8px; min-width:0; flex:1 1 240px; border:1px solid var(--line); padding:10px 12px; background:var(--panel); }
+.ad-reading-record:hover { border-color:var(--accent); }
+.ad-reading-record svg { flex:none; }
+.ad-reading-record small,.ad-reading-record strong { display:block; }
+.ad-reading-record small { color:var(--muted); margin-bottom:4px; }

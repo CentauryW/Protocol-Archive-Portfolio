@@ -1,0 +1,64 @@
+{
+  "agents": [
+    {
+      "id": "demo-kite",
+      "uuid": "demo-kite",
+      "name": {
+        "en": "Kite",
+        "zh-Hans": "纸鸢"
+      },
+      "description": {
+        "en": "Records handoffs and checks station logs during signal exercises.",
+        "zh-Hans": "记录信号演练中的交接并核对站台日志。"
+      },
+      "role": {
+        "en": "Signal observer",
+        "zh-Hans": "信号观察员"
+      },
+      "roleId": null,
+      "urls": {
+        "icon": "demo-kite-icon",
+        "bust": null,
+        "full": null,
+        "background": null,
+        "roleIcon": null
+      }
+    },
+    {
+      "id": "demo-slate",
+      "uuid": "demo-slate",
+      "name": {
+        "en": "Slate",
+        "zh-Hans": "石简"
+      },
+      "description": {
+        "en": "Reviews receiver notes and signs off on training markers.",
+        "zh-Hans": "复核接收器记录并签收训练标记。"
+      },
+      "role": {
+        "en": "Checkpoint recorder",
+        "zh-Hans": "检查点记录员"
+      },
+      "roleId": null,
+      "urls": {
+        "icon": "demo-slate-icon",
+        "bust": null,
+        "full": null,
+        "background": null,
+        "roleIcon": null
+      }
+    }
+  ],
+  "assets": {
+    "demo-kite-icon": {
+      "variants": {
+        "icon": "assets/portraits/kite.png"
+      }
+    },
+    "demo-slate-icon": {
+      "variants": {
+        "icon": "assets/portraits/slate.png"
+      }
+    }
+  }
+}

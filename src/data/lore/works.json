@@ -1,0 +1,42 @@
+[
+  {
+    "id": "demo-signal-log",
+    "kind": "article",
+    "title": {
+      "en": "West Gate Signal Log",
+      "zh-Hans": "西门信号日志"
+    },
+    "summary": {
+      "en": "Two editions document a training marker handoff at West Gate. The amended log adds the signed receipt and the beacon’s operating limits.",
+      "zh-Hans": "两版日志记录西门的训练标记交接。修订版加入签收记录和信标的运行限制。"
+    },
+    "originalLanguage": "en"
+  },
+  {
+    "id": "demo-receiver-audit",
+    "kind": "article",
+    "title": {
+      "en": "Receiver Audit",
+      "zh-Hans": "接收器核查"
+    },
+    "summary": {
+      "en": "A separate receiver trace records a missed acknowledgment, an Omega station check, and a call sign whose origin remains unknown.",
+      "zh-Hans": "独立的接收器记录载明一次确认信号丢失、一次欧米伽站台检查，以及一个来源未明的呼号。"
+    },
+    "originalLanguage": "en"
+  },
+  {
+    "id": "demo-reference-card",
+    "kind": "article",
+    "title": {
+      "en": "Checkpoint Reference Card",
+      "zh-Hans": "检查点参考卡"
+    },
+    "summary": {
+      "en": "Defines the exercise window and what its marker can signal.",
+      "zh-Hans": "规定演练时段及标记能发送的信号。"
+    },
+    "originalLanguage": "en",
+    "referenceForWorkId": "demo-signal-log"
+  }
+]

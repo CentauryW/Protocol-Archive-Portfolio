@@ -1,0 +1,82 @@
+[
+  {
+    "id": "alpha-demo-kite",
+    "canonicalAgentId": "demo-kite",
+    "world": "alpha",
+    "name": {
+      "en": "Kite",
+      "zh-Hans": "纸鸢"
+    },
+    "originalLanguage": "en",
+    "agentNumber": null,
+    "realName": null,
+    "origin": null,
+    "role": null,
+    "portrait": "assets/portraits/kite.png",
+    "artwork": null,
+    "background": null,
+    "biography": null,
+    "verificationStatus": "demo",
+    "sourceIds": []
+  },
+  {
+    "id": "alpha-demo-slate",
+    "canonicalAgentId": "demo-slate",
+    "world": "alpha",
+    "name": {
+      "en": "Slate",
+      "zh-Hans": "石简"
+    },
+    "originalLanguage": "en",
+    "agentNumber": null,
+    "realName": null,
+    "origin": null,
+    "role": null,
+    "portrait": "assets/portraits/slate.png",
+    "artwork": null,
+    "background": null,
+    "biography": null,
+    "verificationStatus": "demo",
+    "sourceIds": []
+  },
+  {
+    "id": "omega-demo-kite",
+    "canonicalAgentId": "demo-kite",
+    "world": "omega",
+    "name": {
+      "en": "Kite",
+      "zh-Hans": "纸鸢"
+    },
+    "originalLanguage": "en",
+    "agentNumber": null,
+    "realName": null,
+    "origin": null,
+    "role": null,
+    "portrait": "assets/portraits/kite.png",
+    "artwork": null,
+    "background": null,
+    "biography": null,
+    "verificationStatus": "demo",
+    "sourceIds": []
+  },
+  {
+    "id": "omega-demo-slate",
+    "canonicalAgentId": "demo-slate",
+    "world": "omega",
+    "name": {
+      "en": "Slate",
+      "zh-Hans": "石简"
+    },
+    "originalLanguage": "en",
+    "agentNumber": null,
+    "realName": null,
+    "origin": null,
+    "role": null,
+    "portrait": "assets/portraits/slate.png",
+    "artwork": null,
+    "background": null,
+    "biography": null,
+    "verificationStatus": "demo",
+    "sourceIds": []
+  }
+]

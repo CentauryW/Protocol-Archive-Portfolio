@@ -1,0 +1,6 @@
+WEST GATE SIGNAL LOG | AMENDED EDITION
+DEMO | Fictional record | 2025-01-12
+
+[1] The exercise desk checked the signed receipt from Slate. It confirms the 14:05 physical handoff recorded in the first edition.
+
+[2] In the current exercise setup, the West Gate beacon emits training-only signals. Its configuration has no operational channel.

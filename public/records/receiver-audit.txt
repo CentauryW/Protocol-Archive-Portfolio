@@ -1,0 +1,8 @@
+RECEIVER AUDIT
+DEMO | Fictional record | 2025-01-13
+
+[1] No receiver acknowledgment arrived at 14:05. The operator marked the handoff as failed based on telemetry alone. The console could not see the physical checkpoint.
+
+[2] The Omega station attendance sheet records Omega Kite at its console. The station run was tracked separately from the Alpha exercise.
+
+[3] A separate incoming message carries the Kite call sign. Its source station is unlogged. The call sign alone cannot establish which Kite sent it.

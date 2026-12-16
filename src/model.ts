@@ -1,0 +1,13 @@
+import type { Archive } from './archive';
+export type Agent=Archive['agents'][number];
+export type Relationship=Archive['relationships'][number];
+export type Event=Archive['events'][number];
+export type Source=Archive['sources'][number];
+export type Theory=Archive['theories'][number];
+export type World=Agent['world'];
+export type EvidenceLevel=Relationship['evidenceLevel'];
+export type RelationType=Relationship['relationshipType'];
+export type Localized=Record<string,string>;
+export type Mode='force'|'dual'|'ego';
+export const relationTypes={ally:'#63aaff',conflict:'#ff4655',historical:'#e3b46c',personal:'#58d5b1',mysterious:'#bc95ff',colleague:'#8393a3'} as const;
+export const evidenceTypes={confirmed:'',implied:'7 5',theory:'2 5'} as const;

@@ -1,0 +1,48 @@
+[
+  {
+    "id": "demo-participant-alpha",
+    "workId": "demo-signal-log",
+    "label": {
+      "en": "Kite",
+      "zh-Hans": "纸鸢"
+    },
+    "canonicalAgentId": "demo-kite",
+    "world": "alpha",
+    "agentId": "alpha-demo-kite",
+    "worldBasis": "World specified in the cited synthetic record."
+  },
+  {
+    "id": "demo-participant-slate",
+    "workId": "demo-signal-log",
+    "label": {
+      "en": "Slate",
+      "zh-Hans": "石简"
+    },
+    "canonicalAgentId": "demo-slate",
+    "world": "alpha",
+    "agentId": "alpha-demo-slate",
+    "worldBasis": "World specified in the cited synthetic record."
+  },
+  {
+    "id": "demo-participant-omega",
+    "workId": "demo-receiver-audit",
+    "label": {
+      "en": "Kite",
+      "zh-Hans": "纸鸢"
+    },
+    "canonicalAgentId": "demo-kite",
+    "world": "omega",
+    "agentId": "omega-demo-kite",
+    "worldBasis": "World specified in the cited synthetic record."
+  },
+  {
+    "id": "demo-participant-unknown",
+    "workId": "demo-receiver-audit",
+    "label": {
+      "en": "Kite",
+      "zh-Hans": "纸鸢"
+    },
+    "canonicalAgentId": "demo-kite",
+    "world": "unknown"
+  }
+]

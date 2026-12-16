@@ -1,0 +1,47 @@
+[
+  {
+    "id": "demo-log-first",
+    "workId": "demo-signal-log",
+    "platform": "Exercise log",
+    "publisher": "West Gate desk",
+    "editionKind": "original",
+    "title": {
+      "en": "First edition",
+      "zh-Hans": "初版"
+    },
+    "publishedAt": "2025-01-10",
+    "pageLanguage": "en"
+  },
+  {
+    "id": "demo-log-amended",
+    "workId": "demo-signal-log",
+    "platform": "Exercise log",
+    "publisher": "West Gate desk",
+    "editionKind": "revision",
+    "title": {
+      "en": "Amended edition",
+      "zh-Hans": "修订版"
+    },
+    "publishedAt": "2025-01-12",
+    "pageLanguage": "en",
+    "derivedFromReleaseId": "demo-log-first"
+  },
+  {
+    "id": "demo-audit-release",
+    "workId": "demo-receiver-audit",
+    "platform": "Receiver record",
+    "publisher": "Receiver desk",
+    "editionKind": "original",
+    "publishedAt": "2025-01-13",
+    "pageLanguage": "en"
+  },
+  {
+    "id": "demo-card-release",
+    "workId": "demo-reference-card",
+    "platform": "Training reference",
+    "publisher": "Exercise desk",
+    "editionKind": "auxiliary",
+    "publishedAt": "2025-01-09",
+    "pageLanguage": "en"
+  }
+]

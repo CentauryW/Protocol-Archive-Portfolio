@@ -1,0 +1,42 @@
+[
+  {
+    "id": "demo-handoff-edge",
+    "sourceAgentId": "alpha-demo-kite",
+    "targetAgentId": "alpha-demo-slate",
+    "relationshipType": "colleague",
+    "evidenceLevel": "implied",
+    "directional": true,
+    "eventIds": [],
+    "sourceIds": [],
+    "verificationStatus": "demo",
+    "originalLanguage": "en",
+    "title": {
+      "en": "Training marker handoff",
+      "zh-Hans": "训练标记交接"
+    },
+    "description": {
+      "en": "A synthetic relationship for the Alpha West Gate exercise. Follow the West Gate Signal Log for the evidence chain.",
+      "zh-Hans": "阿尔法西门演练中的合成关系。证据链见西门信号日志。"
+    }
+  },
+  {
+    "id": "demo-console-edge",
+    "sourceAgentId": "omega-demo-kite",
+    "targetAgentId": "omega-demo-slate",
+    "relationshipType": "colleague",
+    "evidenceLevel": "implied",
+    "directional": false,
+    "eventIds": [],
+    "sourceIds": [],
+    "verificationStatus": "demo",
+    "originalLanguage": "en",
+    "title": {
+      "en": "Training console pair",
+      "zh-Hans": "训练控制台搭档"
+    },
+    "description": {
+      "en": "An illustrative roster edge for the separate Omega exercise.",
+      "zh-Hans": "用于说明独立欧米伽演练的合成搭档关系。"
+    }
+  }
+]

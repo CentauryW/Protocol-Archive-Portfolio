@@ -1,0 +1,78 @@
+[
+  {
+    "id": "demo-source-west-gate-log-first",
+    "releaseId": "demo-log-first",
+    "role": "original",
+    "channel": "West Gate log · first edition",
+    "identityStatus": "verified",
+    "identityBasis": "Authored synthetic record with an explicit edition.",
+    "accessStatus": "public",
+    "contentCheck": "direct",
+    "checkedAt": "2025-01-10",
+    "externalIds": [
+      {
+        "namespace": "demo-local",
+        "type": "textFile",
+        "value": "west-gate-log-first.txt"
+      }
+    ],
+    "rights": {}
+  },
+  {
+    "id": "demo-source-west-gate-log-amended",
+    "releaseId": "demo-log-amended",
+    "role": "original",
+    "channel": "West Gate log · amended edition",
+    "identityStatus": "verified",
+    "identityBasis": "Authored synthetic record with an explicit edition.",
+    "accessStatus": "public",
+    "contentCheck": "direct",
+    "checkedAt": "2025-01-12",
+    "externalIds": [
+      {
+        "namespace": "demo-local",
+        "type": "textFile",
+        "value": "west-gate-log-amended.txt"
+      }
+    ],
+    "rights": {}
+  },
+  {
+    "id": "demo-source-receiver-audit",
+    "releaseId": "demo-audit-release",
+    "role": "original",
+    "channel": "Receiver audit",
+    "identityStatus": "verified",
+    "identityBasis": "Authored synthetic record with an explicit edition.",
+    "accessStatus": "public",
+    "contentCheck": "direct",
+    "checkedAt": "2025-01-13",
+    "externalIds": [
+      {
+        "namespace": "demo-local",
+        "type": "textFile",
+        "value": "receiver-audit.txt"
+      }
+    ],
+    "rights": {}
+  },
+  {
+    "id": "demo-source-checkpoint-card",
+    "releaseId": "demo-card-release",
+    "role": "original",
+    "channel": "Checkpoint reference card",
+    "identityStatus": "verified",
+    "identityBasis": "Authored synthetic record with an explicit edition.",
+    "accessStatus": "public",
+    "contentCheck": "direct",
+    "checkedAt": "2025-01-09",
+    "externalIds": [
+      {
+        "namespace": "demo-local",
+        "type": "textFile",
+        "value": "checkpoint-card.txt"
+      }
+    ],
+    "rights": {}
+  }
+]

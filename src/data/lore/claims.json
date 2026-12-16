@@ -1,0 +1,96 @@
+[
+  {
+    "id": "demo-claim-handoff",
+    "statement": {
+      "en": "Kite handed the training marker to Slate at Alpha West Gate.",
+      "zh-Hans": "纸鸢在阿尔法西门将训练标记交给石简。"
+    },
+    "domain": "worldFact",
+    "applicability": {
+      "status": "historical",
+      "period": "Alpha exercise · 14:05",
+      "releaseIds": [
+        "demo-log-first",
+        "demo-log-amended"
+      ]
+    },
+    "worldScope": "alpha",
+    "worldReview": "verified",
+    "reviewStatus": "verified",
+    "evidenceLevel": "confirmed",
+    "rationale": "The desk log and signed receipt directly record a physical handoff. The missing acknowledgment is retained as contrary telemetry with narrower coverage.",
+    "historicalStatus": "current",
+    "factTime": "occurrence",
+    "links": [
+      {
+        "id": "demo-checkpoint-note-claim-link",
+        "evidenceId": "demo-checkpoint-note",
+        "stance": "supports",
+        "rationale": "The observer logged the physical handoff.",
+        "citationIds": [
+          "demo-checkpoint-note-citation"
+        ]
+      },
+      {
+        "id": "demo-signed-receipt-claim-link",
+        "evidenceId": "demo-signed-receipt",
+        "stance": "supports",
+        "rationale": "The amended edition cites the checked receipt.",
+        "citationIds": [
+          "demo-signed-receipt-citation"
+        ]
+      },
+      {
+        "id": "demo-reference-note-claim-link",
+        "evidenceId": "demo-reference-note",
+        "stance": "qualifies",
+        "rationale": "The operating card limits the exercise and the marker’s meaning.",
+        "citationIds": [
+          "demo-reference-note-citation"
+        ]
+      },
+      {
+        "id": "demo-audit-refutation-claim-link",
+        "evidenceId": "demo-audit-refutation",
+        "stance": "refutes",
+        "rationale": "The receiver report says the handoff failed, based solely on an absent acknowledgment.",
+        "citationIds": [
+          "demo-audit-refutation-citation"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "demo-claim-training-only",
+    "statement": {
+      "en": "The West Gate beacon currently transmits training signals only.",
+      "zh-Hans": "西门信标目前仅发送训练信号。"
+    },
+    "domain": "worldFact",
+    "applicability": {
+      "status": "current",
+      "period": "Amended exercise setup",
+      "releaseIds": [
+        "demo-log-amended"
+      ]
+    },
+    "worldScope": "alpha",
+    "worldReview": "verified",
+    "reviewStatus": "verified",
+    "evidenceLevel": "confirmed",
+    "rationale": "The amended log explicitly documents the current setting.",
+    "historicalStatus": "current",
+    "factTime": "periodState",
+    "links": [
+      {
+        "id": "demo-config-note-claim-link",
+        "evidenceId": "demo-config-note",
+        "stance": "supports",
+        "rationale": "The current operating configuration is stated here.",
+        "citationIds": [
+          "demo-config-note-citation"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "id": "demo-participant-alpha-link",
+    "participantId": "demo-participant-alpha",
+    "person": {
+      "agentId": "alpha-demo-kite"
+    },
+    "target": {
+      "kind": "evidence",
+      "id": "demo-checkpoint-note"
+    },
+    "role": "appearance",
+    "review": "verified",
+    "basis": "World-specific identity recorded in the source.",
+    "citations": [
+      {
+        "evidenceId": "demo-checkpoint-note",
+        "citationId": "demo-checkpoint-note-citation"
+      }
+    ],
+    "applicability": "citedReleases",
+    "status": "current"
+  },
+  {
+    "id": "demo-participant-slate-link",
+    "participantId": "demo-participant-slate",
+    "person": {
+      "agentId": "alpha-demo-slate"
+    },
+    "target": {
+      "kind": "evidence",
+      "id": "demo-checkpoint-note"
+    },
+    "role": "appearance",
+    "review": "verified",
+    "basis": "World-specific identity recorded in the source.",
+    "citations": [
+      {
+        "evidenceId": "demo-checkpoint-note",
+        "citationId": "demo-checkpoint-note-citation"
+      }
+    ],
+    "applicability": "citedReleases",
+    "status": "current"
+  },
+  {
+    "id": "demo-participant-omega-link",
+    "participantId": "demo-participant-omega",
+    "person": {
+      "agentId": "omega-demo-kite"
+    },
+    "target": {
+      "kind": "evidence",
+      "id": "demo-audit-omega"
+    },
+    "role": "appearance",
+    "review": "verified",
+    "basis": "World-specific identity recorded in the source.",
+    "citations": [
+      {
+        "evidenceId": "demo-audit-omega",
+        "citationId": "demo-audit-omega-citation"
+      }
+    ],
+    "applicability": "citedReleases",
+    "status": "current"
+  },
+  {
+    "id": "demo-participant-unknown-link",
+    "participantId": "demo-participant-unknown",
+    "person": {
+      "canonicalAgentId": "demo-kite"
+    },
+    "target": {
+      "kind": "evidence",
+      "id": "demo-audit-unresolved"
+    },
+    "role": "mention",
+    "review": "verified",
+    "basis": "Call sign appears, sender remains unknown.",
+    "citations": [
+      {
+        "evidenceId": "demo-audit-unresolved",
+        "citationId": "demo-audit-unresolved-citation"
+      }
+    ],
+    "applicability": "citedReleases",
+    "status": "current"
+  }
+]

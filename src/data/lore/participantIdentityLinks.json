@@ -1,0 +1,16 @@
+[
+  {
+    "id": "demo-distinct-worlds",
+    "participantIds": [
+      "demo-participant-alpha",
+      "demo-participant-omega"
+    ],
+    "kind": "differentIndividuals",
+    "evidenceLevel": "confirmed",
+    "evidenceIds": [
+      "demo-checkpoint-note",
+      "demo-audit-omega"
+    ],
+    "basis": "Synthetic records name two different stations and two world-specific instances."
+  }
+]

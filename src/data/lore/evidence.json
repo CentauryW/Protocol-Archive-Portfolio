@@ -1,0 +1,212 @@
+[
+  {
+    "id": "demo-checkpoint-note",
+    "workId": "demo-signal-log",
+    "kind": "passage",
+    "summary": {
+      "en": "The Alpha desk logs a physical handoff from Kite to Slate at 14:05.",
+      "zh-Hans": "阿尔法记录员登记纸鸢在 14:05 将标记亲手交给石简。"
+    },
+    "domain": "worldFact",
+    "eligibility": "eligible",
+    "verificationScope": "The numbered paragraph in this synthetic source edition.",
+    "worldScope": "alpha",
+    "worldReview": "verified",
+    "canonStatus": "canon",
+    "citations": [
+      {
+        "id": "demo-checkpoint-note-citation",
+        "sourceRecordId": "demo-source-west-gate-log-first",
+        "locationReview": "verified",
+        "checkedAt": "2025-01-10",
+        "locator": {
+          "kind": "articlePassage",
+          "section": "Numbered record",
+          "firstParagraph": 1,
+          "lastParagraph": 1,
+          "language": "en"
+        }
+      }
+    ]
+  },
+  {
+    "id": "demo-signed-receipt",
+    "workId": "demo-signal-log",
+    "kind": "passage",
+    "summary": {
+      "en": "The amended log checks the signed receipt and confirms the handoff.",
+      "zh-Hans": "修订日志复核签收记录，确认交接发生。"
+    },
+    "domain": "worldFact",
+    "eligibility": "eligible",
+    "verificationScope": "The numbered paragraph in this synthetic source edition.",
+    "worldScope": "alpha",
+    "worldReview": "verified",
+    "canonStatus": "canon",
+    "citations": [
+      {
+        "id": "demo-signed-receipt-citation",
+        "sourceRecordId": "demo-source-west-gate-log-amended",
+        "locationReview": "verified",
+        "checkedAt": "2025-01-12",
+        "locator": {
+          "kind": "articlePassage",
+          "section": "Numbered record",
+          "firstParagraph": 1,
+          "lastParagraph": 1,
+          "language": "en"
+        }
+      }
+    ]
+  },
+  {
+    "id": "demo-config-note",
+    "workId": "demo-signal-log",
+    "kind": "passage",
+    "summary": {
+      "en": "The beacon’s current configuration permits training signals only.",
+      "zh-Hans": "信标现行配置只允许发送训练信号。"
+    },
+    "domain": "worldFact",
+    "eligibility": "eligible",
+    "verificationScope": "The numbered paragraph in this synthetic source edition.",
+    "worldScope": "alpha",
+    "worldReview": "verified",
+    "canonStatus": "canon",
+    "citations": [
+      {
+        "id": "demo-config-note-citation",
+        "sourceRecordId": "demo-source-west-gate-log-amended",
+        "locationReview": "verified",
+        "checkedAt": "2025-01-12",
+        "locator": {
+          "kind": "articlePassage",
+          "section": "Numbered record",
+          "firstParagraph": 2,
+          "lastParagraph": 2,
+          "language": "en"
+        }
+      }
+    ]
+  },
+  {
+    "id": "demo-audit-refutation",
+    "workId": "demo-receiver-audit",
+    "kind": "passage",
+    "summary": {
+      "en": "The receiver saw no acknowledgment and reported a failed handoff.",
+      "zh-Hans": "接收器未收到确认信号，报告交接失败。"
+    },
+    "domain": "depiction",
+    "eligibility": "eligible",
+    "verificationScope": "The numbered paragraph in this synthetic source edition.",
+    "worldScope": "alpha",
+    "worldReview": "verified",
+    "canonStatus": "notApplicable",
+    "citations": [
+      {
+        "id": "demo-audit-refutation-citation",
+        "sourceRecordId": "demo-source-receiver-audit",
+        "locationReview": "verified",
+        "checkedAt": "2025-01-13",
+        "locator": {
+          "kind": "articlePassage",
+          "section": "Numbered record",
+          "firstParagraph": 1,
+          "lastParagraph": 1,
+          "language": "en"
+        }
+      }
+    ]
+  },
+  {
+    "id": "demo-audit-omega",
+    "workId": "demo-receiver-audit",
+    "kind": "passage",
+    "summary": {
+      "en": "A separate attendance sheet places Omega Kite at the Omega console.",
+      "zh-Hans": "独立的签到记录显示欧米伽纸鸢在欧米伽控制台。"
+    },
+    "domain": "depiction",
+    "eligibility": "eligible",
+    "verificationScope": "The numbered paragraph in this synthetic source edition.",
+    "worldScope": "omega",
+    "worldReview": "verified",
+    "canonStatus": "notApplicable",
+    "citations": [
+      {
+        "id": "demo-audit-omega-citation",
+        "sourceRecordId": "demo-source-receiver-audit",
+        "locationReview": "verified",
+        "checkedAt": "2025-01-13",
+        "locator": {
+          "kind": "articlePassage",
+          "section": "Numbered record",
+          "firstParagraph": 2,
+          "lastParagraph": 2,
+          "language": "en"
+        }
+      }
+    ]
+  },
+  {
+    "id": "demo-audit-unresolved",
+    "workId": "demo-receiver-audit",
+    "kind": "passage",
+    "summary": {
+      "en": "A reused Kite call sign has no station or world assignment.",
+      "zh-Hans": "再次出现的纸鸢呼号缺少站台和世界线归属。"
+    },
+    "domain": "depiction",
+    "eligibility": "eligible",
+    "verificationScope": "The numbered paragraph in this synthetic source edition.",
+    "worldScope": "unknown",
+    "worldReview": "pending",
+    "canonStatus": "notApplicable",
+    "citations": [
+      {
+        "id": "demo-audit-unresolved-citation",
+        "sourceRecordId": "demo-source-receiver-audit",
+        "locationReview": "verified",
+        "checkedAt": "2025-01-13",
+        "locator": {
+          "kind": "articlePassage",
+          "section": "Numbered record",
+          "firstParagraph": 3,
+          "lastParagraph": 3,
+          "language": "en"
+        }
+      }
+    ]
+  },
+  {
+    "id": "demo-reference-note",
+    "workId": "demo-reference-card",
+    "kind": "passage",
+    "summary": {
+      "en": "The reference card limits the marker to the Alpha exercise window.",
+      "zh-Hans": "参考卡把标记的用途限定于阿尔法训练时段。"
+    },
+    "domain": "depiction",
+    "eligibility": "eligible",
+    "verificationScope": "The numbered paragraph in this synthetic source edition.",
+    "worldScope": "alpha",
+    "worldReview": "verified",
+    "canonStatus": "notApplicable",
+    "citations": [
+      {
+        "id": "demo-reference-note-citation",
+        "sourceRecordId": "demo-source-checkpoint-card",
+        "locationReview": "verified",
+        "checkedAt": "2025-01-09",
+        "locator": {
+          "kind": "articlePassage",
+          "section": "Numbered record",
+          "firstParagraph": 1,
+          "lastParagraph": 1,
+          "language": "en"
+        }
+      }
+    ]
+  }
+]

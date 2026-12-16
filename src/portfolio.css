@@ -1,0 +1,65 @@
+.top .global-demo {
+  display: inline-flex;
+  min-height: 30px;
+  align-items: center;
+  padding-inline: 10px;
+  white-space: nowrap;
+  letter-spacing: .02em;
+}
+
+.ad .portfolio-query {
+  margin: 10px 0;
+  border-left: 2px solid #76cfc2;
+  padding: 6px 10px;
+  background: #172c34;
+  color: #bcf1e9;
+}
+
+.portfolio-provenance {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  align-items: center;
+  overflow-wrap: anywhere;
+}
+
+.ad-content {
+  scroll-margin-top: 48px;
+}
+
+.portfolio-stances {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  gap: 12px;
+  align-items: start;
+}
+
+.portfolio-stances > section {
+  background: var(--deep);
+  border: 1px solid var(--line);
+  border-top: 2px solid #76cfc2;
+  padding: 12px;
+}
+
+.portfolio-stances > [data-stance="qualifies"] { border-top-color: #e7be81; }
+.portfolio-stances > [data-stance="refutes"] { border-top-color: #ee8a94; }
+
+@media (max-width: 655px) {
+  .top .global-demo {
+    font-size: 9px;
+    padding-inline: 5px;
+    min-height: 24px;
+  }
+  .top .brand {
+    min-width: 0;
+  }
+  .top .brand small {
+    display: none;
+  }
+  .top .brand strong {
+    font-size: 12px;
+  }
+  .top .brand-mark {
+    width: 20px;
+  }
+}
