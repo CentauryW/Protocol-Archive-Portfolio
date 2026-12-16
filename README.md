@@ -14,6 +14,8 @@ This portfolio edition applies the original project's data model, query rules, a
 
 ## Interactive Demo
 
+[Open the online demo](https://centauryw.github.io/Protocol-Archive-Portfolio/)
+
 ![Desktop Network showing two worlds and synthetic relationships](docs/screenshots/network-desktop.png)
 
 ![Desktop evidence chain showing support, qualifications, and contrary evidence](docs/screenshots/evidence-desktop.png)
@@ -75,7 +77,7 @@ I started Protocol Archive and defined what it needed to capture, what counted a
 
 ## Current Status & Roadmap
 
-The private original implements a bilingual archive, source and edition navigation, character profiles, evidence queries, and an interactive graph. Its verified baseline retained 60 character-world nodes and zero approved relationship edges. This portfolio edition uses four synthetic character-world nodes and two illustrative edges. It runs locally with the same core validation and query rules.
+The private original implements a bilingual archive, source and edition navigation, character profiles, evidence queries, and an interactive graph. Its verified baseline retained 60 character-world nodes and zero approved relationship edges. This portfolio edition uses four synthetic character-world nodes and two illustrative edges. The local and hosted demos use the same core validation and query rules.
 
 Planned work on the original project includes expanding the narrative archive, modeling approved relationships from cited evidence, building an interactive timeline, tracking identities across worlds, and improving interface readability. I plan to continue sharing public updates as work progresses. When the full narrative site is ready for public release, I will add its link here. Any original game records or assets will be considered separately for public use and will require a rights review before distribution.
 
